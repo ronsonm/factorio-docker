@@ -2,12 +2,18 @@
   "2.1.25": {
     "sha256": "78da2f5aa99e9e0af7586d6bf82c04aae91165d53036720dabb26e855688f3ae",
     "tags": [
-      "latest",
       "stable",
       "stable-2.1.25",
       "2",
       "2.1",
       "2.1.25"
+    ]
+  },
+  "2.1.26": {
+    "sha256": "28f23a8eba5308a99b7c089307aa14a620ffdb575b6fe9fffbb36e071600795b",
+    "tags": [
+      "latest",
+      "2.1.26"
     ]
   }
 }
